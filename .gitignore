@@ -1,0 +1,13 @@
+# VS Code settings
+.vscode/
+
+# Large raw data files
+*.csv
+*.xlsx
+
+# QGIS files
+*.gpkg
+*.qgz
+
+# folders
+seoul_people/
